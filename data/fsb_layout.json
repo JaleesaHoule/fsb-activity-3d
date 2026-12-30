@@ -1,0 +1,10953 @@
+{
+ "meta": {
+  "n_columns": 16,
+  "synthetic": false,
+  "n_neurons": 1360,
+  "family_counts": {
+   "FC": 235,
+   "PFG": 22,
+   "PFL": 50,
+   "PFN": 443,
+   "PFR": 30,
+   "hDelta": 189,
+   "vDelta": 391
+  },
+  "type_counts": {
+   "FC1A,FC1B,FC1F": 38,
+   "FC1C,FC1E": 37,
+   "FC1D": 29,
+   "FC2A": 17,
+   "FC2B": 28,
+   "FC2C": 40,
+   "FC3": 46,
+   "PFGs": 22,
+   "PFL1": 14,
+   "PFL2": 12,
+   "PFL3": 24,
+   "PFNa": 55,
+   "PFNd": 40,
+   "PFNm": 83,
+   "PFNp": 244,
+   "PFNv": 21,
+   "PFR": 30,
+   "hDeltaA": 12,
+   "hDeltaB": 18,
+   "hDeltaC": 21,
+   "hDeltaD": 8,
+   "hDeltaE": 8,
+   "hDeltaF": 8,
+   "hDeltaG": 8,
+   "hDeltaH": 8,
+   "hDeltaI": 17,
+   "hDeltaJ": 30,
+   "hDeltaK": 31,
+   "hDeltaL": 12,
+   "hDeltaM": 8,
+   "vDeltaA_a": 55,
+   "vDeltaA_b": 26,
+   "vDeltaB": 23,
+   "vDeltaC": 19,
+   "vDeltaD": 23,
+   "vDeltaE": 16,
+   "vDeltaF": 19,
+   "vDeltaG,vDeltaH": 19,
+   "vDeltaI_a": 21,
+   "vDeltaI_b": 13,
+   "vDeltaJ": 11,
+   "vDeltaK": 39,
+   "vDeltaL": 43,
+   "vDeltaM": 64
+  },
+  "lane_order": [
+   "PFN",
+   "hDelta",
+   "vDelta",
+   "FC",
+   "PFR",
+   "PFG",
+   "PFL"
+  ]
+ },
+ "neurons": [
+  {
+   "id": 720575940630692143,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940617073876,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940633791571,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940619293622,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940634647732,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940622156148,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940616299348,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940637303415,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940623280457,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940625962152,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940628307706,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940623807932,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940612327446,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940604518944,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940630410321,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940616287377,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940615682955,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940618774352,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940613552018,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940634046399,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940633797677,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940643567652,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940639935963,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940609774434,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940633013412,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940628810071,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940618694638,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940620356822,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940624166949,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940626646790,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940607330825,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940636994111,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940618627377,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940626894588,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940645202467,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940630822175,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940610268366,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940627782014,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940641215104,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940619141254,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940629757496,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940630764359,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940619068352,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940618781861,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940634348024,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940627669886,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940626471957,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940621255011,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940618858837,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940627807994,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940628766780,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940627786270,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940624274276,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940617773865,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940627054988,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940615957853,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940621750285,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940631132985,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940635095452,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940613434786,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940616828969,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940624836810,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940610634725,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940612248743,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940627104259,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940633021084,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940616617245,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940628695660,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940626666857,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940613214098,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940611475097,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940612712401,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940626800400,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940626493461,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940614515398,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940634360056,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940621656815,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940613754527,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940606646962,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940625395096,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940621712166,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940627675121,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940606615561,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940634313071,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940638901875,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940612831486,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940638060632,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940623581005,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940625938856,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940621167496,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940612692963,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940617787550,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940626897148,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940623004711,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940628587202,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940624417052,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940615764061,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940627666793,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940627618801,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940634309565,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940620339438,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940636271706,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940620391337,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940621132065,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940618348760,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940614920379,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940616856645,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940631166637,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940649126009,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940637906803,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940635319407,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940620476843,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940638006128,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940626356648,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940628552826,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940627901687,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940636868186,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940625932275,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940620156795,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940620554740,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940624135205,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940624403044,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940635814512,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940628708624,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940631724717,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940627667984,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940612453522,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940619160769,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940624282430,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940612807830,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940633054874,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940610615269,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940616884765,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940626304936,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940630411311,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940602800608,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940620040780,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940637729370,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940637898072,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940638494416,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940610813682,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940630444625,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940628211340,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940633946045,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940625537301,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940608147413,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940613497490,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940619586676,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940621478861,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940628141818,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940620142196,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940610894450,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940638662232,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940621800586,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940637477565,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940620365812,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940618129355,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940628206391,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940638845648,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940636260442,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940629923883,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940619715568,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940628763002,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940617920670,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940637558618,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940604064958,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940624039370,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940624612912,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940623242168,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940620058537,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940607721685,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940615661661,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940630979748,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940623344460,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940619469488,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940628720079,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940604110513,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940611376882,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940612594855,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940618704043,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940623023287,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940625493604,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940624738234,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940619271344,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940617801675,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940619056705,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940627385031,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940615283771,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940603048108,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940621585446,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940622713638,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940603942846,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940613760927,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940645009699,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940616829481,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940627831657,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940626682384,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940617736827,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940637745853,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940616136733,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940624175653,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940622846099,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940632372380,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940612973096,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940633135455,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940636923108,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940626858831,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940627306124,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940622805798,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940610686938,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940625346362,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940625968792,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940627067654,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940638250112,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940629786103,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940615677780,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940615877410,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940637238505,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940605384882,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940619578352,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940604019424,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940631347596,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940638490531,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940638846080,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940620719273,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940615916957,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940618437979,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940622940967,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940620649292,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940604612832,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940619832188,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940637344613,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940610642289,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940628585922,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940623088565,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940608939362,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940631614675,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940610355186,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940616967508,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940614017534,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940617934576,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940626759656,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940619489857,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940623815155,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940628088823,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940614013382,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940623392949,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940631483167,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940614735558,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940639812304,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940630993581,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940638017862,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940654008993,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940618746491,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940619972446,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940610219715,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940615133755,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940644786228,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940616828201,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940621076144,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940623154407,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940626923029,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940604868286,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940634036159,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940616728038,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940621598954,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940636702174,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940615985449,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940618875886,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940631991507,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940629846841,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940631725087,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940615965323,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940626351256,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940628630011,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940630590255,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940625683077,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940606723081,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940629135378,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940643638807,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940618198977,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940616813858,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940612318673,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940630020409,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940611583923,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940613829535,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940609604875,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940633442468,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940624082725,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940619087013,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940609116740,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940624337338,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940620202266,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940623784231,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940638678616,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940635481262,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940623956813,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940628797512,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940624759652,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940614230499,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940618050776,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940636063204,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940619237985,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940629712727,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940629999119,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940621276952,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940623419465,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940603747360,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940610860250,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940624295096,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940617296155,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940630556743,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940627460337,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940643535982,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940632216289,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940619069093,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940632653719,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940628789626,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940626119240,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940613526674,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940630596921,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940627526376,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940622374783,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940620147067,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940639590528,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940619503445,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940627377346,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940638081870,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940638843776,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940609536120,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940615098683,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940628242220,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940616571938,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940610776900,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940628375166,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940620007412,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940605890434,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940629399287,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940620818721,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940612310824,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940617585624,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940613714430,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940630602444,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940633391211,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940615442315,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940644607011,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940629864259,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940650362614,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940613490841,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940630735378,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940637475561,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940617178369,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940616896581,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940619114689,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940619818593,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940653654433,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940608064707,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940614055180,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940621289571,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940638890192,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940609869922,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940605379506,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940629315900,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940615782841,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940612710184,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940616599360,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940612828926,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940614923963,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940629823993,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940622781624,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940645002019,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940633656255,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940650870774,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940645238819,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940614002143,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940630016249,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940638542936,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940618146901,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940606734258,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940624852057,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940621499004,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940615694009,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940625009182,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940622200042,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940630411823,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940629008079,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940626111527,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940638070862,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940604786889,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940641723808,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940625470266,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940632640703,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940613374879,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940620899964,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940613412258,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940629889080,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940623816848,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940653093793,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940622514695,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940645405060,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940625013144,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940614355654,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940628083712,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940627174928,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940623261703,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940623474412,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940621537023,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940622856781,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940654122657,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940629388027,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940622559882,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940623738516,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940621746154,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940628182722,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940634752225,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940623194632,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940627029254,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940615988710,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940616765469,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940608859694,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940621978904,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940648938617,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940630427340,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940623022315,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940619428272,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940611363954,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940610612337,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940634355960,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940643498788,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940632082148,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940645918340,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940632180909,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940625925892,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940611947235,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940635911396,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940634043640,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940629117566,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940623781268,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940609183950,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940624888010,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940629899628,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940635869541,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940629516793,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940603238828,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940627400776,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940628048428,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940623059214,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940621501380,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940604238816,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940612248883,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940603943456,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940617559125,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940611944675,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940638319744,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940624576258,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940621485552,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940621434150,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940612154664,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940620095100,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940635467150,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940612249651,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940609175758,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940619010286,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940630852300,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940625816212,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940616470417,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940630985811,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940613492114,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940638086528,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940638608216,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940628623616,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940612109363,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940610448307,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940610403826,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940623440381,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940617417270,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940635462318,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940620639152,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940621292996,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940628003739,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940616267348,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940610694067,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940615267933,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940653053857,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940627145627,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940637790013,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940643526510,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940622307248,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940610929114,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940638846848,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940627119089,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940618248869,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940623043732,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940645552948,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940625781180,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940627137009,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940614886331,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940603844017,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940633015452,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940626856041,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940630504991,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940619274416,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940625609810,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940610545561,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940637356351,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940615654715,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940615484633,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940604833982,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940617068066,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940638498000,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940627648299,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940628806607,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940625733909,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940610451123,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940620629364,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940614837222,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940624608714,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940627826448,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940622184189,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940640359643,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940620708702,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940658852481,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940631353683,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940625905295,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940622905869,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940627712335,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940646521988,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940614966214,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940629343196,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940614012134,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940642245064,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940627296652,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940638251904,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940618461349,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940630463007,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940633724852,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940626749545,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940620958814,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940621424854,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940618317726,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940616007005,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940620443764,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940622840300,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940628819447,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940640993933,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940616072861,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940645927812,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940630479631,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940633815800,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940622733607,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940629515126,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940631468258,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940627048976,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940628789698,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940622092522,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940627852226,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940622089195,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940619968892,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940603942944,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940625748753,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940603676774,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940638114357,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940630984749,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940631372845,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940626541075,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940619550708,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940615250235,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940619253869,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940619060289,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940637211957,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940623540007,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940629272850,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940630844447,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940628072748,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940615610836,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940642013088,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940619737510,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940618956198,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940634248184,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940615664779,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940645448756,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940627799808,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940627399783,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940613115289,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940618622191,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940615711745,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940618742864,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940635666409,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940630278028,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940622184701,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940623468988,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940625817256,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940618236752,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940646126644,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940613440479,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940620224801,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940621512291,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940627296396,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940610151130,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940652733089,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940632059673,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940637487694,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940613403042,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940618679280,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940618867888,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940624167973,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940640241037,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940615712468,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940624638650,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940627121168,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940626237726,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940620267073,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940630580255,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940633848683,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940618709184,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940629357074,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940640698064,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940636322367,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940608435012,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940630017593,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940624326462,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940613301471,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940629864515,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940620007589,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940634244207,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940622265525,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940638678131,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940627851458,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940625294217,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940629139708,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940620059425,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940620109082,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940609843349,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940611468185,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940630792275,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940627916410,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940635887593,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940631698861,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940607339971,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940616221401,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940626216177,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940612824239,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940613842700,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940605591730,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940629983884,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940637890621,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940626947331,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940642051232,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940604157361,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940615468703,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940643259336,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940644038180,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940619228737,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940612234467,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940604498208,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940609214072,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940613388753,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940629448463,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940626534986,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940620476748,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940619906219,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940633946775,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940629842499,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940610623402,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940614615557,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940617337413,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940621581526,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940618814424,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940639400307,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940620700886,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940624023480,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940637983814,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940611006170,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940631024977,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940634809230,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940617523416,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940628802632,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940625556611,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940626609128,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940622994151,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940620228641,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940604667825,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940616826409,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940620350332,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940622746365,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940615961739,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940628471868,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940633423255,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940630758014,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940639279679,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940630268044,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940628695034,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940629202681,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940615645841,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940628764268,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940634575711,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940626510666,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940625951321,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940616218452,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940632423442,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940624583708,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940619141405,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940625969064,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940621586628,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940626063944,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940620831308,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940630786733,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940623299772,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940626048711,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940629827907,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940639598963,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940617716770,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940635239342,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940641557133,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940642984471,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940612568985,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940618624239,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940618734575,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940626579185,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940613729695,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940608982392,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940610636773,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940627269562,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940615742977,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940608352451,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940623498476,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940619419227,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940620632652,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940626533714,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940622908660,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940622331786,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940636330729,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940619766655,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940629846636,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940610449587,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940615043670,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940625029925,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940626102790,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940611453041,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940627617866,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940629506012,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940605380274,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940632052010,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940612852898,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940616657989,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940621132253,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940634040244,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940608242756,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940614336106,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940636212964,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940613762207,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940645448995,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940630644132,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940627126787,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940633913239,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940615748753,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940641715144,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940614308283,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940627569658,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940612131025,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940610161813,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940630019385,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940608068035,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940647872889,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940612862882,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940642071968,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940626166012,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940627426069,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940612377775,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940610682261,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940632091929,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940615785755,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940642492360,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940630769612,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940631369149,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940606933634,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940624611018,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940633368171,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940618523585,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940617819185,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940629860683,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940622147881,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940619994294,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940637912739,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940618844757,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940618177739,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940622014471,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940630541416,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940618407333,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940629609167,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940629196283,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940615914613,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940616855074,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940619989765,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940610177203,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940637994328,
+   "family": "vDelta",
+   "type": "vDeltaI_b",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940626347848,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940623540813,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940640257152,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940629331663,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940630058827,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940618963694,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940613958412,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940625437706,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940615650009,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940615502130,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940620004590,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940624276410,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940637783971,
+   "family": "vDelta",
+   "type": "vDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940612585011,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940629955915,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940622345933,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940627305100,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940637794163,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940638252672,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940616520517,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940626302982,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940603807422,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940621496956,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940616571682,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940644615790,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940619835892,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940606681099,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940623880013,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940628567034,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940627934449,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940618772870,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940626205702,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940612824978,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940618710918,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940611419414,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940604561766,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940624824963,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940622569827,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940624364474,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940629700138,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940622455369,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940619157595,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940620478847,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940636330217,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940616586077,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940619196398,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940611243946,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940616204091,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940627615610,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940622451699,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940608179268,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940643221271,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940612488615,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940623540557,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940624280676,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940614900127,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940618798470,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940631165613,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940613959180,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940623889552,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940640785267,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940619226689,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940636662244,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940610409957,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940615889638,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940621731475,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940644808227,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940631080552,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940636191977,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940632943199,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940621587396,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940616324386,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940608279747,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940610810482,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940635229797,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940635852766,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940611102469,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940635586851,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940614123570,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940611758819,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940614939990,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940623290603,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940632259865,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940637837621,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940650516214,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940628707858,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940638857424,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940633982303,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940628207951,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940658531713,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940638070505,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940631025219,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940624163109,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940619967727,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940633519514,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940619891060,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940630050105,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940619051088,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940613839116,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940628990713,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940610440049,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940635588131,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940609370466,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940618884299,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940614413106,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940618388615,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940608839800,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940628639735,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940615326779,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940629535788,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940627543171,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940623233259,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940624861017,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940634489592,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940604125105,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940616580379,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940611211542,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940624700674,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940618648235,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940616231252,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940618970606,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940627929722,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940623279357,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940625678650,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940628972119,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940632074521,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940650338038,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940630836807,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940630087030,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940626819088,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940631303212,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940613348271,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940610665445,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940617921877,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940626605211,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940611308259,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940611243690,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940613353726,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940621025037,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940621193864,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940633819487,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940622943731,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940611679461,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940629550039,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940617211968,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940625131913,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940643922724,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940604067761,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940631426700,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940624895821,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940610640357,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940621343764,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940644631587,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940638310784,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940626660358,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940625453145,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940620789697,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940615018838,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940633623743,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940607527381,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940628999929,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940610147790,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940619327041,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940641981600,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940629703722,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940609019512,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940607287305,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940602831328,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940610160789,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940609261922,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940622438634,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940618688276,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940613441442,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940616842141,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940636916713,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940615134011,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940618463960,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940619578608,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940612316847,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940618225067,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940604065470,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940611263602,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940607250697,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940612895650,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940621202200,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940626898504,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940632716128,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940616323101,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940612925078,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940636143796,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940628458812,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940629538858,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940627162344,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940618153153,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940624093884,
+   "family": "vDelta",
+   "type": "vDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940620314304,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940610137969,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940625880472,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940628218959,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940607343829,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940629497462,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940619126950,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940632841367,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940607290633,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940625760017,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940624863516,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940627418750,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940628320515,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940632803007,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940619140262,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940626180358,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940628031531,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940635201422,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940630434430,
+   "family": "FC",
+   "type": "FC1C,FC1E",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940623712656,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940610363059,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940611726829,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940630256402,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940614442090,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940613005937,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940621117684,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940607227228,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940618133371,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940636735198,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940630398551,
+   "family": "vDelta",
+   "type": "vDeltaA_b",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940624827523,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940636802532,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940634843247,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940618867627,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940633303743,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940618997440,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940630591506,
+   "family": "FC",
+   "type": "FC3",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940623500692,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940617949861,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940621442601,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940617600064,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940635412622,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940623044327,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940629758762,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940619780973,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940638663000,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940632720279,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940626535189,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940619781229,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940625176092,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940613682602,
+   "family": "vDelta",
+   "type": "vDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940619935152,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940622709065,
+   "family": "FC",
+   "type": "FC1D",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940634534255,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940635886057,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940626692039,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940618792942,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940629597647,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940613184362,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940627740922,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940616956673,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940632803223,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940612939154,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940625172764,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940620657140,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940623131319,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940625579141,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940617501533,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940610157410,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940625821017,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940642486747,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940604518432,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940623590221,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940615973771,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940638542424,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940622392299,
+   "family": "vDelta",
+   "type": "vDeltaG,vDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940612589735,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940628045762,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940620014356,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940635530359,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940630343210,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940631413156,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940625637562,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940622406260,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940621231459,
+   "family": "vDelta",
+   "type": "vDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940615463825,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940622870666,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940604709920,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940623222542,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940622683491,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940618744047,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940621764490,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940620957353,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940612627058,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940628860476,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940606683228,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940632669977,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940633658559,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940632097965,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940624737869,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940626666345,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940616968733,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940622348725,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940630976568,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940639468789,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940608370866,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940620818977,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940644733975,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940631049519,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940607285001,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940616885824,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940631785441,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940617236667,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940627935610,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940630148655,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940620191777,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940624215245,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940630892344,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940602747360,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940613326250,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940636380649,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940615220802,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940614154786,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940627943966,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940615654100,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940624103399,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940622811116,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940619085478,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940630025528,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940611091780,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940614738956,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940626763688,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940626429383,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940624940336,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940639596507,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940608047299,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940615193138,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940635430030,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940628136809,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940630728588,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940623937976,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940610670250,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940619802800,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940626964240,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940612211496,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940642936100,
+   "family": "FC",
+   "type": "FC2A",
+   "role": "readout",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940630631736,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940622942868,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940614530098,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940622296573,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940627730206,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940631983277,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940602920364,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940625392650,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940634360824,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940621838826,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940639710883,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940630019323,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940613268370,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940612851367,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940628457448,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940628067846,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940623904551,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940629483735,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940619648116,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940619006087,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940612972693,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940611527794,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940626099343,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940618403719,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940623897955,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940650420726,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940621040112,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940624320318,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940617498688,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940639473909,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940615183755,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940631151663,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940630653604,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940628029378,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940618759361,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940631520839,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940629526570,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940633848312,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940624617397,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940611939026,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940612892670,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940628219479,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940616330267,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940625541434,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940628907524,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940611117380,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940628211244,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940638076733,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940631366483,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940610178417,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940643937316,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940620952865,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940623490748,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940635678942,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940617494232,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940612272424,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940644706083,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940629076473,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940610877098,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 1
+  },
+  {
+   "id": 720575940643702551,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940612936154,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940624336316,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940607309577,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940628029634,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940611415449,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940621975081,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940629865925,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940640228661,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940620014203,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940643703588,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940629468739,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940624562952,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940616543745,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940636069348,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940643408164,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940636313701,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940622727629,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940631725011,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940623310780,
+   "family": "hDelta",
+   "type": "hDeltaJ",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940625308162,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940638328765,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940623430621,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940618901553,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940643338020,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940644658542,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940629606475,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940616097093,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940612870952,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940632339682,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940635319663,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940628120402,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940622234326,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940629922934,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940622422507,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940622471721,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940623585255,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940635969758,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940616966557,
+   "family": "PFN",
+   "type": "PFNv",
+   "role": "input",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940621501720,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940622986219,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940624754981,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940628675948,
+   "family": "vDelta",
+   "type": "vDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940621515391,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940630773585,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940651284726,
+   "family": "hDelta",
+   "type": "hDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940636588724,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940621709388,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940635153527,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940624905404,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940629113388,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940621088536,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940616410171,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940616654370,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940625850938,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940628377856,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940620028795,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940619683311,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940632651219,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940630335596,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940627899900,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940623801125,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940633437176,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940630007916,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 9
+  },
+  {
+   "id": 720575940639404416,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940620028513,
+   "family": "hDelta",
+   "type": "hDeltaA",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940640164029,
+   "family": "vDelta",
+   "type": "vDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940616617940,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940626343305,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940603932448,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940635632023,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940611181518,
+   "family": "PFR",
+   "type": "PFR",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940617784118,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940629039660,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940626812777,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940620012020,
+   "family": "hDelta",
+   "type": "hDeltaF",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940626849301,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940624888880,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  },
+  {
+   "id": 720575940653347830,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940633909600,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940624136489,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940631508255,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940628168458,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940624222014,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 7
+  },
+  {
+   "id": 720575940619913221,
+   "family": "hDelta",
+   "type": "hDeltaH",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940615783097,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940621019674,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940620841310,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940621825518,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940622136129,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940641591248,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 15
+  },
+  {
+   "id": 720575940625721331,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940607837707,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940630941994,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940624381966,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940631620689,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940626371898,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940631257647,
+   "family": "hDelta",
+   "type": "hDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940616103254,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940641567885,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940622899453,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940634419051,
+   "family": "hDelta",
+   "type": "hDeltaE",
+   "role": "local",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940632718944,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940621139482,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940630520314,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "L",
+   "column": 11
+  },
+  {
+   "id": 720575940632891106,
+   "family": "hDelta",
+   "type": "hDeltaB",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940606731529,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940608208835,
+   "family": "hDelta",
+   "type": "hDeltaG",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940623084471,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940633412971,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940633744747,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940615687380,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940636914287,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 14
+  },
+  {
+   "id": 720575940636969182,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940622217654,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 5
+  },
+  {
+   "id": 720575940618787841,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940627033875,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940641239181,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940627228328,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940622815123,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 6
+  },
+  {
+   "id": 720575940620197441,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940653346550,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "L",
+   "column": 12
+  },
+  {
+   "id": 720575940628576250,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 11
+  },
+  {
+   "id": 720575940625902823,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940611612018,
+   "family": "PFN",
+   "type": "PFNm",
+   "role": "input",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940630814762,
+   "family": "hDelta",
+   "type": "hDeltaI",
+   "role": "local",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940612765330,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940612861842,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 4
+  },
+  {
+   "id": 720575940619401563,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940616462310,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940630898515,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940610444530,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940626781522,
+   "family": "PFN",
+   "type": "PFNa",
+   "role": "input",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940632934355,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940616839654,
+   "family": "vDelta",
+   "type": "vDeltaA_a",
+   "role": "local",
+   "side": "L",
+   "column": 5
+  },
+  {
+   "id": 720575940626859599,
+   "family": "vDelta",
+   "type": "vDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940637625203,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940632707539,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940621086079,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940625413763,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 8
+  },
+  {
+   "id": 720575940622331274,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940622312472,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 8
+  },
+  {
+   "id": 720575940621749261,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "L",
+   "column": 6
+  },
+  {
+   "id": 720575940624126183,
+   "family": "FC",
+   "type": "FC2C",
+   "role": "readout",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940641173376,
+   "family": "PFG",
+   "type": "PFGs",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940605640905,
+   "family": "PFL",
+   "type": "PFL3",
+   "role": "output",
+   "side": "R",
+   "column": 0
+  },
+  {
+   "id": 720575940631619384,
+   "family": "hDelta",
+   "type": "hDeltaD",
+   "role": "local",
+   "side": "R",
+   "column": 12
+  },
+  {
+   "id": 720575940616764731,
+   "family": "PFL",
+   "type": "PFL1",
+   "role": "output",
+   "side": "L",
+   "column": 2
+  },
+  {
+   "id": 720575940631552204,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940618651608,
+   "family": "vDelta",
+   "type": "vDeltaI_a",
+   "role": "local",
+   "side": "R",
+   "column": 1
+  },
+  {
+   "id": 720575940603409632,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "L",
+   "column": 0
+  },
+  {
+   "id": 720575940625424642,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 10
+  },
+  {
+   "id": 720575940621073246,
+   "family": "PFN",
+   "type": "PFNp",
+   "role": "input",
+   "side": "R",
+   "column": 7
+  },
+  {
+   "id": 720575940613231313,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940626382973,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 10
+  },
+  {
+   "id": 720575940615023628,
+   "family": "vDelta",
+   "type": "vDeltaL",
+   "role": "local",
+   "side": "L",
+   "column": 3
+  },
+  {
+   "id": 720575940638576462,
+   "family": "vDelta",
+   "type": "vDeltaM",
+   "role": "local",
+   "side": "L",
+   "column": 14
+  },
+  {
+   "id": 720575940624483216,
+   "family": "FC",
+   "type": "FC1A,FC1B,FC1F",
+   "role": "readout",
+   "side": "L",
+   "column": 9
+  },
+  {
+   "id": 720575940621347583,
+   "family": "hDelta",
+   "type": "hDeltaC",
+   "role": "local",
+   "side": "R",
+   "column": 4
+  },
+  {
+   "id": 720575940635990640,
+   "family": "PFL",
+   "type": "PFL2",
+   "role": "output",
+   "side": "R",
+   "column": 13
+  },
+  {
+   "id": 720575940631004728,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "R",
+   "column": 15
+  },
+  {
+   "id": 720575940636229183,
+   "family": "FC",
+   "type": "FC2B",
+   "role": "readout",
+   "side": "L",
+   "column": 13
+  },
+  {
+   "id": 720575940613674663,
+   "family": "PFN",
+   "type": "PFNd",
+   "role": "input",
+   "side": "R",
+   "column": 2
+  },
+  {
+   "id": 720575940620932813,
+   "family": "hDelta",
+   "type": "hDeltaK",
+   "role": "local",
+   "side": "R",
+   "column": 3
+  }
+ ]
+}

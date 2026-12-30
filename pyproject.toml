@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsb-activity-3d"
+version = "0.1.0"
+description = "Interactive 3D view of the Drosophila fan-shaped body, built from FlyWire cell types and connectivity"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["pywebview>=5"]
+docs = ["sphinx>=7"]
+data = ["fafbseg", "numpy", "pandas"]
+media = ["playwright"]
+
+[project.scripts]
+fsb3d = "fsb3d.__main__:main"
+
+[tool.setuptools]
+packages = ["fsb3d"]
+
+[tool.setuptools.package-data]
+fsb3d = ["*.html"]
