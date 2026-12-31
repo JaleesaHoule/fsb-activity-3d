@@ -1,0 +1,481 @@
+{
+ "params": {
+  "gain": 3.0,
+  "axon_weight": 0.5,
+  "inhibition": 5.0,
+  "tau": 0.05,
+  "dt": 0.005
+ },
+ "columns": {
+  "width_nm": 93500.0,
+  "centre_deg": -127.07097676013919,
+  "fit": 0.8998778165469336,
+  "shift_deg": {
+   "PFNa_left": 43.0,
+   "PFNa_right": -42.5,
+   "PFNd_left": 34.2,
+   "PFNd_right": -31.6,
+   "PFNv_left": 39.3,
+   "PFNv_right": -42.7
+  }
+ },
+ "cells": {
+  "hDeltaB": 18,
+  "hDeltaC": 21,
+  "hDeltaJ": 30
+ },
+ "pfn_share_of_input": {
+  "hDeltaB": {
+   "PFNa": 0.0013,
+   "PFNd": 0.5269,
+   "PFNv": 0.0925
+  },
+  "hDeltaC": {
+   "PFNa": 0.0315,
+   "PFNd": 0.0008,
+   "PFNv": 0.0071
+  },
+  "hDeltaJ": {
+   "PFNa": 0.0315,
+   "PFNd": 0.0402,
+   "PFNv": 0.0117
+  }
+ },
+ "travel_error_deg": {
+  "hDeltaB": {
+   "bump": 52.9,
+   "change": 16.0
+  },
+  "hDeltaC": {
+   "bump": 83.4,
+   "change": 18.9
+  },
+  "hDeltaJ": {
+   "bump": 76.3,
+   "change": 25.7
+  }
+ },
+ "airflow_error_deg": {
+  "hDeltaB": {
+   "bump": 90.1,
+   "change": 114.7
+  },
+  "hDeltaC": {
+   "bump": 105.4,
+   "change": 154.3
+  },
+  "hDeltaJ": {
+   "bump": 95.6,
+   "change": 152.3
+  }
+ },
+ "travel_error_silenced_deg": {
+  "PFNa": {
+   "bump": 52.2,
+   "change": 16.0
+  },
+  "PFNd": {
+   "bump": 68.6,
+   "change": 15.0
+  },
+  "PFNv": {
+   "bump": 76.8,
+   "change": 43.0
+  }
+ },
+ "travel_error_shuffled_deg": [
+  {
+   "bump": 88.0,
+   "change": 81.3
+  },
+  {
+   "bump": 94.2,
+   "change": 104.2
+  },
+  {
+   "bump": 85.1,
+   "change": 96.4
+  },
+  {
+   "bump": 101.2,
+   "change": 108.8
+  },
+  {
+   "bump": 82.7,
+   "change": 84.9
+  },
+  {
+   "bump": 88.0,
+   "change": 84.8
+  },
+  {
+   "bump": 94.3,
+   "change": 100.7
+  },
+  {
+   "bump": 85.0,
+   "change": 87.2
+  },
+  {
+   "bump": 88.5,
+   "change": 96.3
+  },
+  {
+   "bump": 91.9,
+   "change": 92.2
+  },
+  {
+   "bump": 88.3,
+   "change": 78.8
+  },
+  {
+   "bump": 87.8,
+   "change": 91.4
+  },
+  {
+   "bump": 92.6,
+   "change": 96.5
+  },
+  {
+   "bump": 85.2,
+   "change": 87.7
+  },
+  {
+   "bump": 79.1,
+   "change": 65.0
+  },
+  {
+   "bump": 84.3,
+   "change": 91.6
+  },
+  {
+   "bump": 94.2,
+   "change": 95.8
+  },
+  {
+   "bump": 82.3,
+   "change": 79.1
+  },
+  {
+   "bump": 90.8,
+   "change": 99.1
+  },
+  {
+   "bump": 85.1,
+   "change": 78.5
+  }
+ ],
+ "travel_error_sweep_deg": [
+  {
+   "axon_weight": 0.0,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 92.6,
+   "change": 144.5
+  },
+  {
+   "axon_weight": 0.0,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 92.7,
+   "change": 144.8
+  },
+  {
+   "axon_weight": 0.0,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 92.6,
+   "change": 145.4
+  },
+  {
+   "axon_weight": 0.0,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 92.6,
+   "change": 146.0
+  },
+  {
+   "axon_weight": 0.0,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 90.2,
+   "change": 65.6
+  },
+  {
+   "axon_weight": 0.0,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 92.4,
+   "change": 90.8
+  },
+  {
+   "axon_weight": 0.25,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 86.4,
+   "change": 93.0
+  },
+  {
+   "axon_weight": 0.25,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 86.4,
+   "change": 89.3
+  },
+  {
+   "axon_weight": 0.25,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 85.2,
+   "change": 56.8
+  },
+  {
+   "axon_weight": 0.25,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 86.0,
+   "change": 62.1
+  },
+  {
+   "axon_weight": 0.25,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 73.2,
+   "change": 37.5
+  },
+  {
+   "axon_weight": 0.25,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 73.8,
+   "change": 33.6
+  },
+  {
+   "axon_weight": 0.4,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 58.7,
+   "change": 19.3
+  },
+  {
+   "axon_weight": 0.4,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 58.5,
+   "change": 18.2
+  },
+  {
+   "axon_weight": 0.4,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 61.4,
+   "change": 19.3
+  },
+  {
+   "axon_weight": 0.4,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 60.6,
+   "change": 17.4
+  },
+  {
+   "axon_weight": 0.4,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 74.4,
+   "change": 22.9
+  },
+  {
+   "axon_weight": 0.4,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 69.1,
+   "change": 20.2
+  },
+  {
+   "axon_weight": 0.5,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 43.8,
+   "change": 16.4
+  },
+  {
+   "axon_weight": 0.5,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 43.2,
+   "change": 15.9
+  },
+  {
+   "axon_weight": 0.5,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 55.9,
+   "change": 17.2
+  },
+  {
+   "axon_weight": 0.5,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 52.8,
+   "change": 15.9
+  },
+  {
+   "axon_weight": 0.5,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 76.3,
+   "change": 32.6
+  },
+  {
+   "axon_weight": 0.5,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 68.1,
+   "change": 17.9
+  },
+  {
+   "axon_weight": 0.6,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 39.0,
+   "change": 16.7
+  },
+  {
+   "axon_weight": 0.6,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 38.9,
+   "change": 16.3
+  },
+  {
+   "axon_weight": 0.6,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 42.3,
+   "change": 16.8
+  },
+  {
+   "axon_weight": 0.6,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 41.2,
+   "change": 15.7
+  },
+  {
+   "axon_weight": 0.6,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 78.6,
+   "change": 58.6
+  },
+  {
+   "axon_weight": 0.6,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 68.9,
+   "change": 33.7
+  },
+  {
+   "axon_weight": 0.75,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 58.0,
+   "change": 17.3
+  },
+  {
+   "axon_weight": 0.75,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 58.0,
+   "change": 16.8
+  },
+  {
+   "axon_weight": 0.75,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 59.3,
+   "change": 16.7
+  },
+  {
+   "axon_weight": 0.75,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 58.9,
+   "change": 15.4
+  },
+  {
+   "axon_weight": 0.75,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 83.5,
+   "change": 69.6
+  },
+  {
+   "axon_weight": 0.75,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 69.7,
+   "change": 53.0
+  },
+  {
+   "axon_weight": 1.0,
+   "gain": 1.0,
+   "inhibition": 0.0,
+   "bump": 74.0,
+   "change": 17.9
+  },
+  {
+   "axon_weight": 1.0,
+   "gain": 1.0,
+   "inhibition": 5.0,
+   "bump": 74.0,
+   "change": 17.3
+  },
+  {
+   "axon_weight": 1.0,
+   "gain": 3.0,
+   "inhibition": 0.0,
+   "bump": 74.4,
+   "change": 17.3
+  },
+  {
+   "axon_weight": 1.0,
+   "gain": 3.0,
+   "inhibition": 5.0,
+   "bump": 74.2,
+   "change": 14.9
+  },
+  {
+   "axon_weight": 1.0,
+   "gain": 10.0,
+   "inhibition": 0.0,
+   "bump": 86.8,
+   "change": 83.2
+  },
+  {
+   "axon_weight": 1.0,
+   "gain": 10.0,
+   "inhibition": 5.0,
+   "bump": 76.0,
+   "change": 61.1
+  }
+ ],
+ "interaction": {
+  "hDeltaB": {
+   "airflow_effect": 0.0028,
+   "motion_effect": 0.3648,
+   "interaction": 0.0016
+  },
+  "hDeltaC": {
+   "airflow_effect": 0.0234,
+   "motion_effect": 0.0157,
+   "interaction": 0.0059
+  },
+  "hDeltaJ": {
+   "airflow_effect": 0.027,
+   "motion_effect": 0.138,
+   "interaction": 0.0066
+  }
+ }
+}

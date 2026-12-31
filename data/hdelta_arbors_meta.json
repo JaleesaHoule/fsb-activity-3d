@@ -1,0 +1,155 @@
+{
+ "cells": 189,
+ "flagged": {
+  "hDeltaK": 1,
+  "hDeltaJ": 1
+ },
+ "median_separation_um": 49.9,
+ "input_share_median": {
+  "dendrite": 0.98,
+  "axon": 0.36
+ },
+ "edges_match_cx_edges": true,
+ "hdelta_pair_distance_nm": {
+  "median": 121,
+  "max": 1181
+ },
+ "checks": [
+  {
+   "pathway": "PFNa -> hDeltaC",
+   "arbor": "dendrite",
+   "synapses": 601,
+   "cells": 21,
+   "left_minus_right_deg": 85.5,
+   "consistency": 0.92,
+   "focus": 0.96,
+   "shuffled_95th": {
+    "consistency": 0.49,
+    "focus": 0.65
+   }
+  },
+  {
+   "pathway": "PFNa -> hDeltaJ",
+   "arbor": "dendrite",
+   "synapses": 390,
+   "cells": 25,
+   "left_minus_right_deg": 88.1,
+   "consistency": 0.88,
+   "focus": 1.0,
+   "shuffled_95th": {
+    "consistency": 0.4,
+    "focus": 0.8
+   }
+  },
+  {
+   "pathway": "PFNa -> hDeltaJ",
+   "arbor": "axon",
+   "synapses": 37,
+   "cells": 4,
+   "left_minus_right_deg": 62.4,
+   "consistency": 0.97,
+   "focus": 1.0,
+   "shuffled_95th": {
+    "consistency": 0.88,
+    "focus": 1.0
+   }
+  },
+  {
+   "pathway": "PFNd -> hDeltaB",
+   "arbor": "dendrite",
+   "synapses": 6040,
+   "cells": 18,
+   "left_minus_right_deg": 66.2,
+   "consistency": 0.95,
+   "focus": 0.94,
+   "shuffled_95th": {
+    "consistency": 0.55,
+    "focus": 0.69
+   }
+  },
+  {
+   "pathway": "PFNd -> hDeltaB",
+   "arbor": "axon",
+   "synapses": 9447,
+   "cells": 18,
+   "left_minus_right_deg": 69.1,
+   "consistency": 0.94,
+   "focus": 0.96,
+   "shuffled_95th": {
+    "consistency": 0.58,
+    "focus": 0.69
+   }
+  },
+  {
+   "pathway": "PFNd -> hDeltaB",
+   "dendrite_minus_axon_deg": 180.3,
+   "consistency": 0.88,
+   "comparisons": 36
+  },
+  {
+   "pathway": "PFNd -> hDeltaA",
+   "arbor": "dendrite",
+   "synapses": 6,
+   "cells": 1,
+   "left_minus_right_deg": 86.2,
+   "consistency": 1.0,
+   "focus": 1.0,
+   "shuffled_95th": {
+    "consistency": 1.0,
+    "focus": 1.0
+   }
+  },
+  {
+   "pathway": "PFNd -> hDeltaA",
+   "arbor": "axon",
+   "synapses": 1086,
+   "cells": 12,
+   "left_minus_right_deg": 71.1,
+   "consistency": 0.94,
+   "focus": 0.96,
+   "shuffled_95th": {
+    "consistency": 0.56,
+    "focus": 0.73
+   }
+  },
+  {
+   "pathway": "PFNd -> hDeltaJ",
+   "arbor": "dendrite",
+   "synapses": 65,
+   "cells": 9,
+   "left_minus_right_deg": 68.6,
+   "consistency": 0.89,
+   "focus": 1.0,
+   "shuffled_95th": {
+    "consistency": 0.64,
+    "focus": 1.0
+   }
+  },
+  {
+   "pathway": "PFNd -> hDeltaJ",
+   "arbor": "axon",
+   "synapses": 481,
+   "cells": 28,
+   "left_minus_right_deg": 68.8,
+   "consistency": 0.95,
+   "focus": 0.95,
+   "shuffled_95th": {
+    "consistency": 0.46,
+    "focus": 0.77
+   }
+  },
+  {
+   "pathway": "PFNv -> hDeltaB",
+   "arbor": "dendrite",
+   "synapses": 2717,
+   "cells": 18,
+   "left_minus_right_deg": 80.3,
+   "consistency": 0.95,
+   "focus": 0.94,
+   "shuffled_95th": {
+    "consistency": 0.6,
+    "focus": 0.83
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "dataset": "public",
+ "materialization": 783,
+ "n_neurons": 2877,
+ "groups": {
+  "columnar": 1700,
+  "fb_tangential": 610,
+  "ring": 278,
+  "compass": 130,
+  "bridge_local": 46,
+  "bridge_input": 39,
+  "other": 32,
+  "extrinsic_ring": 26,
+  "noduli_input": 16
+ },
+ "sign_counts": {
+  "1": 1791,
+  "-1": 961,
+  "0": 125
+ },
+ "nt_source": {
+  "curated": 1914,
+  "predicted": 742,
+  "unresolved": 125,
+  "curated_type": 78,
+  "curated_mixed": 18
+ },
+ "unresolved_types": [
+  "EL",
+  "ExR2",
+  "ExR3",
+  "FB1C",
+  "FB1H",
+  "FB2A",
+  "FB4L",
+  "FB4M",
+  "FB4Y",
+  "FB5H",
+  "PFGs",
+  "PFL2",
+  "PFR",
+  "PFR_a"
+ ],
+ "n_edges": 300291,
+ "synapses": 1360751,
+ "synapses_by_sign": {
+  "excitatory": 562699,
+  "inhibitory": 744317,
+  "unresolved": 53735
+ },
+ "median_input_fraction_in_model": {
+  "bridge_input": 0.5,
+  "bridge_local": 0.919,
+  "columnar": 0.935,
+  "compass": 0.933,
+  "extrinsic_ring": 0.665,
+  "fb_tangential": 0.636,
+  "noduli_input": 0.438,
+  "other": 0.574,
+  "ring": 0.816
+ },
+ "neurons_without_input": 0,
+ "viewer_cells_check": {
+  "synapses_here": 262600,
+  "synapses_in_conn_embed": 260508
+ }
+}

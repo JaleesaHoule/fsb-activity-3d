@@ -14,6 +14,13 @@ Click inside the viewer first so it receives the arrow keys, then turn with
 
    The interactive viewer is only available in the HTML documentation.
 
-Bump positions are set by simple rules rather than simulated from the
+Bump positions in the viewer are set by simple rules rather than simulated from the
 connectome. The project README lists which parts are data and which are
 schematic.
+
+.. toctree::
+   :maxdepth: 1
+
+   simulation
+
+`Source code on GitHub <https://github.com/JaleesaHoule/fsb-activity-3d>`_

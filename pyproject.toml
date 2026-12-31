@@ -13,8 +13,10 @@ dependencies = []
 [project.optional-dependencies]
 gui = ["pywebview>=5"]
 docs = ["sphinx>=7"]
-data = ["fafbseg", "numpy", "pandas"]
+data = ["fafbseg", "numpy", "pandas", "scipy"]
 media = ["playwright"]
+sim = ["numpy", "pandas", "scipy", "matplotlib"]
+test = ["pytest>=7", "numpy", "pandas", "scipy"]
 
 [project.scripts]
 fsb3d = "fsb3d.__main__:main"
@@ -24,3 +26,6 @@ packages = ["fsb3d"]
 
 [tool.setuptools.package-data]
 fsb3d = ["*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

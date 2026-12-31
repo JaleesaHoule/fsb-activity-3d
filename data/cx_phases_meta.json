@@ -1,0 +1,90 @@
+{
+ "min_syn": 5,
+ "ring_eigenvalues": [
+  1.0,
+  0.58,
+  0.552,
+  0.303,
+  0.244,
+  0.146
+ ],
+ "epg_ring_radius_min_max": [
+  1.09,
+  1.94
+ ],
+ "largest_gap_between_epg_deg": 30.2,
+ "epg_minus_delta7_deg": 178.9,
+ "epg_delta7_agreement": 0.94,
+ "cells_with_both": 162,
+ "assigned": {
+  "EPG": "47/47",
+  "Delta7": "42/42",
+  "EPGt": "4/4",
+  "PEN_a(PEN1)": "20/20",
+  "PEN_b(PEN2)": "22/22",
+  "PEG": "20/20",
+  "PFNa": "55/55",
+  "PFNd": "40/40",
+  "PFNm": "62/83",
+  "PFNp": "60/244",
+  "PFNv": "21/21",
+  "PFL1": "14/14",
+  "PFL2": "12/12",
+  "PFL3": "24/24",
+  "PFR": "28/30"
+ },
+ "median_confidence": {
+  "Delta7": 0.53,
+  "EPGt": 0.91,
+  "PEN_a(PEN1)": 0.87,
+  "PEN_b(PEN2)": 0.84,
+  "PEG": 0.81,
+  "PFNa": 0.93,
+  "PFNd": 0.94,
+  "PFNm": 0.96,
+  "PFNp": 0.97,
+  "PFNv": 0.92,
+  "PFL1": 0.89,
+  "PFL2": 0.89,
+  "PFL3": 0.9,
+  "PFR": 0.92
+ },
+ "left_right_offsets": [
+  {
+   "pathway": "PFNa -> hDeltaC",
+   "harmonic": 1,
+   "synapses": 601,
+   "target_cells": 21,
+   "left_minus_right_deg": 85.5,
+   "consistency": 0.92,
+   "shuffled_consistency_95th": 0.5
+  },
+  {
+   "pathway": "PFNa -> hDeltaJ",
+   "harmonic": 1,
+   "synapses": 427,
+   "target_cells": 26,
+   "left_minus_right_deg": 84.6,
+   "consistency": 0.73,
+   "shuffled_consistency_95th": 0.4
+  },
+  {
+   "pathway": "PFNv -> hDeltaB",
+   "harmonic": 1,
+   "synapses": 2720,
+   "target_cells": 18,
+   "left_minus_right_deg": 80.3,
+   "consistency": 0.95,
+   "shuffled_consistency_95th": 0.58
+  },
+  {
+   "pathway": "PFNd -> hDeltaB",
+   "harmonic": 2,
+   "synapses": 15487,
+   "target_cells": 18,
+   "left_minus_right_deg": 71.4,
+   "consistency": 0.94,
+   "shuffled_consistency_95th": 0.67
+  }
+ ]
+}

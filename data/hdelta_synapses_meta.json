@@ -1,0 +1,34 @@
+{
+ "dataset": "public",
+ "materialization": 783,
+ "units": "nm",
+ "n_cells": 189,
+ "n_expected": 189,
+ "rows": 421223,
+ "all_inputs": {
+  "here": 260994,
+  "cx_neurons": 260994
+ },
+ "model_inputs": {
+  "here": 243951,
+  "cx_edges": 243951
+ },
+ "model_outputs": {
+  "here": 177272,
+  "cx_edges": 177272
+ },
+ "extent_nm": {
+  "x": [
+   466316,
+   582912
+  ],
+  "y": [
+   109392,
+   206752
+  ],
+  "z": [
+   78200,
+   172440
+  ]
+ }
+}
