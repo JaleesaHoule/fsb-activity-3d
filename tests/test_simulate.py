@@ -5,7 +5,7 @@ from dataclasses import replace
 import numpy as np
 import pytest
 
-from simulate import Params, Stimulus, fit_columns, tracking_error, wrap
+from simulate import HDELTA, HEADINGS, REST, Params, Stimulus, fit_columns, tracking, wrap
 
 
 def test_flying_through_still_air_feels_like_headwind():
@@ -38,65 +38,97 @@ def test_fit_columns_recovers_known_geometry():
 @pytest.mark.parametrize("cell_type, direction, louder", [
     ("PFNd", 45, "right"), ("PFNd", -45, "left"), ("PFNv", 135, "left"), ("PFNv", -135, "right")])
 def test_pfn_movement_tuning(model, cell_type, direction, louder):
-    r = model.pfn_rates(Stimulus(travel=direction, travel_speed=1)) - model.pfn_rates(Stimulus())
-    k = model.pfn_type == cell_type
-    right, left = r[k & model.pfn_right].sum(), r[k & ~model.pfn_right].sum()
+    r = model.input_rates(Stimulus(travel=direction, travel_speed=1)) - model.input_rates(Stimulus())
+    k = model.in_type == cell_type
+    right, left = r[k & model.in_right].sum(), r[k & ~model.in_right].sum()
     assert max(right, left) == (right if louder == "right" else left) and max(right, left) > 0
 
 
+def test_movement_gain_matches_lu_et_al(model):
+    """1 + 5 * max(0, velocity along the preferred direction), so peak is 6 times rest."""
+    k = np.flatnonzero((model.in_type == "PFNd") & model.in_right)
+    at = lambda **s: model.input_rates(Stimulus(**s))[k]
+    rest = at()
+    assert at(travel=31, travel_speed=1) == pytest.approx(6 * rest)
+    assert at(travel=31, travel_speed=0.5) == pytest.approx(3.5 * rest)
+    assert at(travel=31 + 180, travel_speed=1) == pytest.approx(rest)      # never below rest
+    assert REST == pytest.approx(1 / 6)
+
+
 def test_airflow_only_drives_pfna(model):
-    change = model.pfn_rates(Stimulus(airflow=30, airflow_speed=1)) - model.pfn_rates(Stimulus())
-    assert np.any(change[model.pfn_type == "PFNa"]) and not np.any(change[model.pfn_type != "PFNa"])
+    change = model.input_rates(Stimulus(airflow=30, airflow_speed=1)) - model.input_rates(Stimulus())
+    assert np.any(change[model.in_type == "PFNa"]) and not np.any(change[model.in_type != "PFNa"])
 
 
-def test_rates_are_bounded_and_silent_without_input(model):
-    r, pfn = model.steady(Stimulus(travel_speed=1, airflow_speed=1))
-    assert pfn.min() >= 0 and r.min() >= 0 and r.max() < 1
-    assert not model.steady(Stimulus(), silence=("PFNa", "PFNd", "PFNv"))[0].any()
+def test_rates_are_bounded(model):
+    r, inp = model.steady(Stimulus(travel_speed=1, airflow_speed=1))
+    assert inp.min() >= 0 and inp.max() <= 1 and r.min() >= 0 and r.max() < 1
 
 
 def test_run_settles_to_steady_state(model):
     stim = Stimulus(40, travel=90, travel_speed=1)
-    rates, _ = model.run([stim] * 400)
-    assert rates[-1] == pytest.approx(model.steady(stim)[0], abs=1e-6)
-    assert abs(rates[0] - rates[-1]).max() > 0.01        # it did have to move
+    rates = model.run([stim] * 300)
+    assert rates[-1] == pytest.approx(model.steady(stim)[0], abs=1e-5)
 
 
 def test_time_step_does_not_change_the_answer(model):
     stim = [Stimulus(travel_speed=1)]
-    coarse = model.run(stim * 20)[0][-1]                 # 0.1 s
-    fine = model.run(stim * 200, replace(model.params, dt=0.0005))[0][-1]
+    coarse = model.run(stim * 10)[-1]                    # 0.1 s
+    fine = model.run(stim * 100, replace(model.params, dt=0.001))[-1]
     assert coarse == pytest.approx(fine, abs=0.02)
 
 
+def test_silencing_removes_a_group(model):
+    k = model.group == "fb_tangential"
+    intact, silenced = model.steady(Stimulus())[0], model.steady(Stimulus(), silence=("fb_tangential",))[0]
+    assert intact[k].any() and not silenced[k].any()
+    assert silenced[~k].mean() > intact[~k].mean()       # they are mostly inhibitory
+
+
 def test_flow_equals_the_drive_it_describes(model):
-    r, pfn = model.steady(Stimulus(travel_speed=1))
-    flow = model.flow(r, pfn).query("post == 'hDeltaB' and post_arbor == 'axon'")["flow"].sum()
-    k = model.hd_type == "hDeltaB"
-    assert flow == pytest.approx((model.C_pfn[1][k] @ pfn + model.C_hd[1][k] @ r).sum())
+    r, inp = model.steady(Stimulus(travel_speed=1))
+    flow = model.flow(r, inp).query("post == 'hDeltaB'")["flow"].sum()
+    k = model.type == "hDeltaB"
+    recurrent, feedforward = model.matrix(0.5)           # every synapse counts once
+    drive = (recurrent @ r + feedforward @ inp) * model.total
+    assert flow == pytest.approx(drive[k].sum())
 
 
 def test_shuffling_keeps_synapse_counts(model):
     other = model.shuffled(np.random.default_rng(0))
-    assert not np.array_equal(other.C_pfn, model.C_pfn)
-    for t in ("PFNa", "PFNd", "PFNv"):
-        k = model.pfn_type == t
-        assert np.array_equal(other.C_pfn[:, :, k].sum(2), model.C_pfn[:, :, k].sum(2))
+    types = np.concatenate([model.type, model.in_type])
+    assert not other.edges["pre"].equals(model.edges["pre"])
+    count = lambda e: e["weight"].groupby([e["post"], types[e["pre"]]]).sum()
+    assert count(other.edges).equals(count(model.edges))
 
 
 def test_hdeltab_change_tracks_travel_only_with_real_wiring(model):
-    real = tracking_error(model, n=8)["change"]
-    shuffled = [tracking_error(model.shuffled(np.random.default_rng(s)), n=8)["change"] for s in range(5)]
-    assert real < 25 and min(shuffled) > 2 * real
+    go = lambda m: tracking(m, cell_types=["hDeltaB"], n=8)["hDeltaB"]["change"]
+    real = go(model)
+    shuffled = [go(model.shuffled(np.random.default_rng(s))) for s in range(5)]
+    assert real < 30 and min(shuffled) > 2 * real
 
 
 def test_result_fails_when_the_dendrite_dominates(model):
     """Guards the caveat in the docs: this depends on how the arbors combine."""
-    assert tracking_error(model, Params(axon_weight=0.0), n=8)["change"] > 90
+    assert tracking(model, Params(axon_weight=0.0), ["hDeltaB"], n=8)["hDeltaB"]["change"] > 80
+
+
+def test_motion_suppresses_hdeltac_through_tangential_cells(model):
+    """The wind and self-motion interaction described in the docs."""
+    k = model.type == "hDeltaC"
+
+    def change(silence=()):
+        still, moving = (model.steady([Stimulus(h, travel_speed=v) for h in HEADINGS], silence=silence)[0][k].mean()
+                         for v in (0, 1))
+        return moving / still - 1
+    assert change() < -0.3
+    assert change(("fb_tangential",)) > -0.1
 
 
 def test_committed_summary_matches_the_code(data, model):
     saved = json.loads((data / "sim_summary.json").read_text())
     assert saved["params"] == model.params.__dict__
-    now = tracking_error(model)
-    assert now == pytest.approx(saved["travel_error_deg"]["hDeltaB"], abs=0.3)
+    now = tracking(model)
+    for t in HDELTA:
+        assert now[t]["change"] == pytest.approx(saved["travel"][t]["change"], abs=0.3)

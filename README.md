@@ -1,14 +1,17 @@
 # Fan-shaped body · 3D activity
 
+[![Tests](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/tests.yml)
+[![Docs](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/docs.yml)
+
 **[Documentation and live viewer](https://jaleesahoule.github.io/fsb-activity-3d/)**
 
-An interactive 3D view of the *Drosophila* fan-shaped body (FB). Steer a fly through wind and watch activity bumps move across 1,360 columnar neurons from the FlyWire connectome.
+An interactive 3D view of the *Drosophila* fan-shaped body (FB). Steer a fly through wind and watch simulated activity move across 1,360 columnar neurons, driven by their real wiring in the FlyWire connectome.
 
-![Steering the fly while the wind direction changes](media/steering.gif)
+![Steering the fly, then showing how activity changes from standing still](media/steering.gif)
 
 Everything runs in one self-contained HTML file: no server, no network access, and no FlyWire account.
 
-> **This is an illustration, not a connectome simulation.** The cell types and connection weights are real. The bump positions and the 3D layout are not. See [What is real and what is schematic](#what-is-real-and-what-is-schematic).
+> **The wiring is real; the inputs and some settings are assumptions.** See [What is real and what is assumed](#what-is-real-and-what-is-assumed).
 
 ## Run it
 
@@ -28,13 +31,17 @@ fsb3d
 | Input | Effect |
 |---|---|
 | ← → (or A D) | Turn the fly |
-| ↑ (or W) | Thrust |
+| ↑ (or W) | Move forward |
 | Wind sliders | Set the direction the wind blows toward, and its speed |
 | Drag / scroll on the 3D panel | Orbit / zoom |
+| Δ vs still | Show how activity and connections *change* from standing still in still air at the same heading |
+| Flying | Let the wind carry the fly. Otherwise it stands its ground and feels the full wind |
 | Family and subtype chips | Show or hide cell types |
-| Connections | Toggle the arrows between active subtypes |
+| Connections | Toggle arrows for the 30 subtype pairs carrying the most signal, or whose signal changed most |
 
 If the keys do nothing, click the arena first.
+
+"hΔB says" is the travel direction read from the simulated hΔB cells. Compare it with "Travel", the true direction: it is off by 24° on average, and by up to 87° at some headings.
 
 ![Showing one cell family at a time](media/families.gif)
 
@@ -48,37 +55,43 @@ If the keys do nothing, click the arena first.
 | PFG | 22 | 1 |
 | PFL | 50 | 3 |
 
-## What is real and what is schematic
+## What is real and what is assumed
 
 **From FlyWire**
 
-- The 1,360 neurons, with their cell types and hemisphere.
-- The 38 × 38 matrix of synapse counts between subtypes. Each neuron's counts are signed by its predicted transmitter: acetylcholine positive, GABA and glutamate negative, and anything else treated as positive.
+- The neurons, their cell types and hemisphere.
+- Every connection in the simulation, as neuron-to-neuron synapse counts. Signs come from curated transmitter labels where they exist, and otherwise from predictions.
+- Left-right position and height for 1,005 of the 1,360 neurons, from where they contact hΔ cells. An hΔ cell is drawn at its output arbor.
 
-**Derived from that matrix**
+**From published recordings**
 
-- Bump height: a subtype with more total input gets a taller bump.
-- Response time and afterglow: both lengthen with the fraction of a subtype's input that comes from hΔ, vΔ and PFG cells.
-- Arrows: drawn between active subtypes whose net weight is at least 1,000 synapses. All of these are net excitatory.
+- How PFN cells respond to movement and airflow. They are inputs to the simulation, not results of it.
 
-**Set by hand**
+**Assumed**
 
-- **Where each bump goes.** PFN bumps follow heading plus a fixed offset per subtype. All other bumps follow wind direction, with offsets for PFL2 (180°) and PFL3 (90°). The hΔ bump therefore matches the wind because it is told to; it is not evidence that the circuit computes wind direction.
-- **Column.** Neurons of each type and side are spread evenly over 16 columns in root ID order. These are not measured column positions.
-- **Layer, depth and slab shape.** Each family is given a band from ventral to dorsal, and hemisphere only shifts a neuron's depth in the slab.
+- Gain, baseline drive, time constant, and how each hΔ cell combines its two arbors.
+- Glutamate is inhibitory. Cells with no known fast transmitter (PFL2, PFR, PFG and a few others) receive input but send none.
+- Brightness is relative to each cell type's own peak, so it cannot be compared between types.
+
+**Schematic**
+
+- The slab shape, depth within it, and the position of the other 355 neurons, mostly PFNp.
 
 ## Rebuild from data
 
 ```text
-pull_layout.py ──► fsb_layout.json ──► embed_layout.py ──► layout_embed.json ─┐
-                        │                                                     ├─► build.py ──► fsb_3d_gui.html
-                        └──► pull_connectivity.py ──► conn_embed.json ────────┘
-                                                             template.html ───┘
+pull_layout.py ─────────► layout ─► embed_layout.py ─────────────────────────────────┐
+pull_connectivity.py ───► subtype list ──────────────────────────────────────────────┤
+pull_model_edges.py ────► network ─► compute_phases.py ───┐                          ├─► build.py ─► fsb_3d_gui.html
+pull_hdelta_synapses.py ► positions ► split_hdelta_arbors.py ─► simulate.py ─► embed_model.py ─┘
+                                                             template.html ──────────┘
 ```
 
-After editing `fsb3d/template.html`, run:
+After editing `fsb3d/template.html`, run `python pipeline/build.py`. After changing the model in `pipeline/simulate.py`, run:
 
 ```bash
+python pipeline/simulate.py --plot
+python pipeline/embed_model.py
 python pipeline/build.py
 ```
 
@@ -92,7 +105,7 @@ python pipeline/pull_connectivity.py  # needs FlyWire access and a token in ~/fl
 python pipeline/build.py
 ```
 
-`pipeline/pull_model_edges.py` pulls a separate neuron-level network of the wider central complex, as a starting point for simulation. The viewer does not use it. Add `--dry-run` to list the neurons and transmitter signs without a token.
+`pipeline/pull_model_edges.py` pulls the neuron-level network of the wider central complex that the simulation runs on. Add `--dry-run` to list the neurons and transmitter signs without a token.
 
 Three more scripts build on that network, in this order. `pipeline/compute_phases.py` recovers a relative compass position for the EPG, PFN and PFL cells from wiring alone, with no token. `pipeline/pull_hdelta_synapses.py` pulls synapse positions for the hΔ cells and needs a token. `pipeline/split_hdelta_arbors.py` uses those positions to split each hΔ cell, and its edges, into two arbors.
 
@@ -107,7 +120,7 @@ pip install -e ".[sim]"
 python pipeline/simulate.py --plot
 ```
 
-This simulates hΔB, hΔC and hΔJ responding to airflow and self-motion, using neuron-level FlyWire wiring. PFN tuning is assumed from published recordings. It is separate from the viewer, which still uses the rules above. Results and limits are in the [documentation](https://jaleesahoule.github.io/fsb-activity-3d/simulation.html), or in [docs/simulation.rst](docs/simulation.rst).
+`pipeline/simulate.py` simulates 1,867 columnar and tangential cells responding to airflow and self-motion. The viewer runs the same model live. Results and limits are in the [documentation](https://jaleesahoule.github.io/fsb-activity-3d/simulation.html), or in [docs/simulation.rst](docs/simulation.rst).
 
 ![Simulated activity and signal flow against direction](media/simulation.png)
 
@@ -118,7 +131,7 @@ pip install -e ".[test]"
 pytest
 ```
 
-The tests need no FlyWire token or network access. One loads the viewer in headless Chrome and is skipped if Chrome is not installed.
+The tests need no FlyWire token or network access. Two run the viewer in headless Chrome, one of them to check that it matches the Python model, and are skipped if Chrome is not installed.
 
 ## Sphinx documentation
 

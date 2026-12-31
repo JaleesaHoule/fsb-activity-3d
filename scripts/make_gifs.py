@@ -36,12 +36,12 @@ def at(t, when):
 
 
 def steer(page, t):
-    """Turn right, thrust, then swing the wind round and turn back."""
+    """Turn, move, then show the change from still while turning with the wind swinging."""
     if at(t, 1.0): page.keyboard.down("ArrowRight")
     if at(t, 2.2):
         page.keyboard.up("ArrowRight")
         page.keyboard.down("ArrowUp")
-    if at(t, 3.8): page.keyboard.up("ArrowUp")
+    if at(t, 3.6): page.click("#modeBtn")
     if 4.2 <= t <= 5.9: set_slider(page, "wdir", min(225, round(45 + 180 * (t - 4.2) / 1.6)))
     if at(t, 6.2): page.keyboard.down("ArrowLeft")
     if at(t, 7.0): page.keyboard.up("ArrowLeft")
@@ -61,7 +61,7 @@ def record(browser, name, seconds, action, selector, width):
     page.goto(PAGE.as_uri())
     for _ in range(25):  # let the bumps settle
         page.evaluate("ms => step(ms)", 1000 / FPS)
-    page.evaluate("cam.yaw = 2.1; cam.dist = 4.8")  # sweep across the broad face, zoomed in
+    page.evaluate("cam.yaw = -0.9; cam.dist = 4.6")  # sweep across the broad face, zoomed in
     with tempfile.TemporaryDirectory() as tmp:
         for i in range(round(seconds * FPS)):
             action(page, i / FPS)

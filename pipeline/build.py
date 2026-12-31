@@ -12,7 +12,8 @@ PAGE = ROOT / "fsb3d" / "fsb_3d_gui.html"
 
 def render():
     html = (ROOT / "fsb3d" / "template.html").read_text(encoding="utf-8")
-    for token, name in (("__LAYOUT__", "layout_embed.json"), ("__CONN__", "conn_embed.json")):
+    for token, name in (("__LAYOUT__", "layout_embed.json"), ("__CONN__", "conn_embed.json"),
+                        ("__MODEL__", "model_embed.json")):
         if html.count(token) != 1:
             raise SystemExit(f"template must contain {token} exactly once")
         html = html.replace(token, (ROOT / "data" / name).read_text(encoding="utf-8").strip())

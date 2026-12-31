@@ -7,12 +7,14 @@ import sys
 import time
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 import build
 import embed_layout
 import pull_layout
 from fsb3d import PAGE, __main__ as launcher
+from simulate import Stimulus
 
 CHROME = next((c for c in ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
                            shutil.which("google-chrome"), shutil.which("chromium")) if c and Path(c).exists()), None)
@@ -81,15 +83,14 @@ def test_launcher_falls_back_without_pywebview(monkeypatch, capsys):
     assert opened == [PAGE.as_uri()] and "pywebview" in capsys.readouterr().out
 
 
-@pytest.mark.skipif(CHROME is None, reason="Chrome is not installed")
-def test_page_runs_in_chrome(tmp_path):
-    """The script must get through setup and the frame loop, which fills these in."""
+def dump_dom(page, tmp_path):
+    """The page's DOM after two seconds of running it in headless Chrome."""
     out = tmp_path / "dom.html"
     with open(out, "wb") as fh:
         chrome = subprocess.Popen(
             [CHROME, "--headless=new", "--disable-gpu", "--no-sandbox", "--no-first-run",
              "--disable-background-networking", "--disable-component-update",
-             f"--user-data-dir={tmp_path / 'profile'}", "--virtual-time-budget=2000", "--dump-dom", PAGE.as_uri()],
+             f"--user-data-dir={tmp_path / 'profile'}", "--virtual-time-budget=2000", "--dump-dom", page.as_uri()],
             stdout=fh, stderr=subprocess.DEVNULL)
     try:
         # Chrome can linger after printing the page, so wait for the page, not the process.
@@ -99,7 +100,53 @@ def test_page_runs_in_chrome(tmp_path):
     finally:
         chrome.kill()
         chrome.wait()
-    dom = out.read_text(encoding="utf-8")
+    return out.read_text(encoding="utf-8")
+
+
+needs_chrome = pytest.mark.skipif(CHROME is None, reason="Chrome is not installed")
+
+
+@needs_chrome
+def test_page_runs_in_chrome(tmp_path):
+    """The script must get through setup and the frame loop, which fills these in."""
+    dom = dump_dom(PAGE, tmp_path)
     assert dom.count('class="subchip') == 38
     assert int(re.search(r'id="stAct"[^>]*>(\d+)<', dom).group(1)) > 0
-    assert re.search(r'id="stHd"[^>]*>\d+°<', dom)
+    assert re.search(r'id="stAir"[^>]*>135° L<', dom)       # wind toward 45 degrees, heading 0
+
+
+@needs_chrome
+def test_viewer_runs_the_same_model_as_python(tmp_path, model):
+    """Settle the page's network on several stimuli and compare every cell."""
+    cases = [Stimulus(), Stimulus(30, travel=0, travel_speed=1), Stimulus(200, travel=140, travel_speed=0.6),
+             Stimulus(75, airflow=-60, airflow_speed=1), Stimulus(310, 90, 0.8, -20, 0.5)]
+    js = [{"heading": c.heading, "travel": c.travel, "travelSpeed": c.travel_speed,
+           "airflow": c.airflow, "airflowSpeed": c.airflow_speed} for c in cases]
+    probe = """<script>{const out=%s.map(st=>{const r=new Float32Array(NS+NI);setInputs(r,st);
+      for(let k=0;k<400;k++)stepNet(r,.02);return [...r].map(v=>+v.toFixed(6));});
+      const e=document.createElement("pre");e.id="probe";e.textContent=JSON.stringify(out);document.body.append(e);}</script>"""
+    page = tmp_path / "probe.html"
+    page.write_text(PAGE.read_text(encoding="utf-8").replace("</body>", probe % json.dumps(js) + "</body>"),
+                    encoding="utf-8")
+    got = np.array(json.loads(re.search(r'<pre id="probe">(.*?)</pre>', dump_dom(page, tmp_path)).group(1)))
+    assert got.T == pytest.approx(np.vstack(model.steady(cases)), abs=1e-4)
+
+
+def test_embedded_model_is_up_to_date(data):
+    import embed_model
+    saved, now = json.loads((data / "model_embed.json").read_text()), embed_model.build()
+    assert saved.keys() == now.keys()
+    for key, value in now.items():
+        if isinstance(value, list) and isinstance(value[0], float):
+            assert saved[key] == pytest.approx(value, abs=2e-3), key
+        elif key != "in_phase":
+            assert saved[key] == value, key
+
+
+def test_measured_positions_separate_the_layers(data):
+    """PFN cells contact hDelta cells ventrally, FC cells further up."""
+    m = json.loads((data / "model_embed.json").read_text())
+    cells = json.loads((data / "fsb_layout.json").read_text())["neurons"]
+    height = lambda family: np.median([h for h, n in zip(m["h"], cells) if h >= 0 and n["family"] == family])
+    assert height("PFN") + 0.1 < height("FC")
+    assert sum(x >= 0 for x in m["x"]) > 900

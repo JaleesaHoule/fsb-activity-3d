@@ -2,7 +2,7 @@ Fan-shaped body · 3D activity
 =============================
 
 Click inside the viewer first so it receives the arrow keys, then turn with
-← and →, thrust with ↑, and drag the 3D panel to orbit.
+← and →, move with ↑, and drag the 3D panel to orbit.
 
 .. raw:: html
 
@@ -14,9 +14,9 @@ Click inside the viewer first so it receives the arrow keys, then turn with
 
    The interactive viewer is only available in the HTML documentation.
 
-Bump positions in the viewer are set by simple rules rather than simulated from the
-connectome. The project README lists which parts are data and which are
-schematic.
+Activity is simulated live from FlyWire synapse counts. The inputs, PFN and
+compass cells, follow published recordings. **Δ vs still** shows how activity
+and connections change from standing still at the same heading.
 
 .. toctree::
    :maxdepth: 1
