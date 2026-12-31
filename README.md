@@ -1,13 +1,20 @@
 # Fan-shaped body · 3D activity
 
 [![Tests](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/tests.yml)
-[![Docs](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/docs.yml)
+[![Docs](https://github.com/JaleesaHoule/fsb-activity-3d/actions/workflows/docs.yml/badge.svg?branch=main)](https://jaleesahoule.github.io/fsb-activity-3d/)
 
-**[Documentation and live viewer](https://jaleesahoule.github.io/fsb-activity-3d/)**
+**[Documentation](https://jaleesahoule.github.io/fsb-activity-3d/)** · [Live viewer](https://jaleesahoule.github.io/fsb-activity-3d/viewer.html) · [Theory: equations, assumptions and data](https://jaleesahoule.github.io/fsb-activity-3d/theory/index.html)
 
 An interactive 3D view of the *Drosophila* fan-shaped body (FB). Steer a fly through wind and watch simulated activity move across 1,360 columnar neurons, driven by their real wiring in the FlyWire connectome.
 
 ![Steering the fly, then showing how activity changes from standing still](media/steering.gif)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/brain-dark.png">
+  <img src="media/brain-light.png" alt="The fly brain in grey, with the fan-shaped body in blue at its centre">
+</picture>
+
+*Where the fan-shaped body sits in the brain, drawn from the real neuropil meshes.*
 
 Everything runs in one self-contained HTML file: no server, no network access, and no FlyWire account.
 
@@ -111,7 +118,7 @@ Three more scripts build on that network, in this order. `pipeline/compute_phase
 
 The viewer's data was pulled in July 2026; the neuron-level network uses FlyWire version 783. Root IDs change as neurons are proofread, so a fresh pull may give different counts.
 
-`python scripts/make_gifs.py` re-records the GIFs. It needs Google Chrome, ffmpeg and `pip install -e ".[media]"`.
+`python scripts/draw_brain.py` redraws the brain diagram and needs `pip install -e ".[data,sim]"`, but no token. `python scripts/make_gifs.py` re-records the GIFs and needs Google Chrome, ffmpeg and `pip install -e ".[media]"`.
 
 ## Simulation
 
@@ -135,7 +142,7 @@ The tests need no FlyWire token or network access. Two run the viewer in headles
 
 ## Sphinx documentation
 
-`docs/` is a working Sphinx site with the live viewer embedded:
+`docs/` is the source of the [documentation site](https://jaleesahoule.github.io/fsb-activity-3d/), which GitHub rebuilds on every push to `main`. To build it yourself:
 
 ```bash
 pip install -e ".[docs]"

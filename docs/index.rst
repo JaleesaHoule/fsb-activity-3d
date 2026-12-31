@@ -1,26 +1,36 @@
-Fan-shaped body · 3D activity
-=============================
+Fan-shaped body 3D
+==================
 
-Click inside the viewer first so it receives the arrow keys, then turn with
-← and →, move with ↑, and drag the 3D panel to orbit.
+A simulation of the *Drosophila* fan-shaped body, built on its real wiring in
+the FlyWire connectome, with an interactive 3D viewer. Steer a fly, set the
+wind, and see how activity and the signal carried by each connection change.
 
-.. raw:: html
+.. image:: ../media/brain-light.png
+   :class: only-light
+   :alt: The fly brain in grey from the front and side, with the fan-shaped body in blue at its centre, and a close-up of the central complex.
 
-   <iframe src="fsb_3d_gui.html" title="Fan-shaped body 3D activity viewer"
-           style="width:100%; height:760px; border:1px solid #ccc; border-radius:8px"></iframe>
-   <p><a href="fsb_3d_gui.html" target="_blank">Open the viewer full screen</a></p>
+.. image:: ../media/brain-dark.png
+   :class: only-dark
+   :alt: The fly brain in grey from the front and side, with the fan-shaped body in blue at its centre, and a close-up of the central complex.
 
-.. only:: not html
+The **fan-shaped body** (blue) sits on the midline, deep in the brain. It is
+drawn here as if the tissue in front of it were clear. It is the largest part of
+the *central complex*, a group of regions that track which way the fly is facing
+and moving and help it steer [Hulse2021]_.
 
-   The interactive viewer is only available in the HTML documentation.
+.. rubric:: Where to start
 
-Activity is simulated live from FlyWire synapse counts. The inputs, PFN and
-compass cells, follow published recordings. **Δ vs still** shows how activity
-and connections change from standing still at the same heading.
+* :doc:`viewer`: fly the simulation in your browser.
+* :doc:`theory/index`: the equations, the assumptions, and what comes from the
+  connectome.
+* :doc:`simulation`: what the model shows, and how far to trust it.
+* :doc:`usage`: install it, run it, and rebuild it from FlyWire.
 
 .. toctree::
-   :maxdepth: 1
+   :hidden:
 
+   viewer
+   theory/index
    simulation
-
-`Source code on GitHub <https://github.com/JaleesaHoule/fsb-activity-3d>`_
+   usage
+   references

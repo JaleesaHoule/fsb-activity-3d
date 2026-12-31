@@ -12,7 +12,7 @@ dependencies = []
 
 [project.optional-dependencies]
 gui = ["pywebview>=5"]
-docs = ["sphinx>=7"]
+docs = ["sphinx>=7", "furo", "sphinx-copybutton"]
 data = ["fafbseg", "numpy", "pandas", "scipy"]
 media = ["playwright"]
 sim = ["numpy", "pandas", "scipy", "matplotlib"]
